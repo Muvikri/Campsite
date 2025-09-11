@@ -1,6 +1,6 @@
 # Proyek HTML Checkpoint
 
-Ini adalah proyek HTML sederhana untuk belajar GitHub.  
+Ini adalah proyek HTML sederhana untuk belajar Html.  
 Setiap commit di repo ini bisa dipakai sebagai *checkpoint* supaya progress tersimpan dengan baik.
 
 ## Cara Menjalankan
