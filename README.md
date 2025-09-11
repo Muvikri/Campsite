@@ -1,4 +1,4 @@
-# Proyek HTML Checkpoint
+# Proyek Campsite Web
 
 Ini adalah proyek HTML sederhana untuk belajar Html.  
 Setiap commit di repo ini bisa dipakai sebagai *checkpoint* supaya progress tersimpan dengan baik.
